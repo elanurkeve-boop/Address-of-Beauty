@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Address of Beauty</title>
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "DvYk4V5Qnb8cmaYJW",
+      });
+   })();
+</script>
+<script src="js/script3.js"></script>
+
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery-js/1.4.0/css/lightgallery.min.css">
+      
+    <link rel="stylesheet" href="css/style3.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+      <link rel="shortcut icon" href="images/address_of_beauty_logo_white_bg.png" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+    <div class="content">
+      <div class="left-side">
+        <div class="address details">
+          <i class="fas fa-map-marker-alt"></i>
+          <div class="topic">Adres</div>
+          <div class="text-one">Surkhet, NP12</div>
+          <div class="text-two">Birendranagar 06</div>
+        </div>
+        <div class="phone details">
+          <i class="fas fa-phone-alt"></i>
+          <div class="topic">Telefon</div>
+          <div class="text-one">+0098 9893 5647</div>
+          <div class="text-two">+0096 3434 5678</div>
+        </div>
+        <div class="email details">
+          <i class="fas fa-envelope"></i>
+          <div class="topic">E-Posta</div>
+          <div class="text-one">Addressbeauty@gmail.com</div>
+          <div class="text-two">info.Addressbeauty@gmail.com</div>
+        </div>
+      </div>
+      <div class="right-side">
+        <div class="topic-text">Bize bir mesaj gönderin</div>
+        <p>Eğer benden herhangi bir çalışmanız varsa veya eğitimimle ilgili herhangi bir sorunuz varsa, bana buradan mesaj gönderebilirsiniz. Size yardımcı olmaktan mutluluk duyarım.</p>
+      <form action="https://formsubmit.co/your@email.com"  method="Post">
+        <div class="input-box">
+          <input type="text"  placeholder="Adınızı girin" required>
+        </div>
+        <div class="input-box">
+          <input type="email" placeholder="E-postanızı girin" required>
+        </div>
+        <div class="input-box message-box">
+          <textarea></textarea>
+        </div>
+        <div class="button">
+          <input type="submit" onclick="sendMail()"  value="Şimdi Gönder" >
+        </div>
+      </form>
+    </div>
+    </div>
+  </div>
+</body>
+</html>

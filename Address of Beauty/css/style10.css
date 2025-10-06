@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,500;0,600;1,100;1,300&display=swap");
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f4f7f8;
+}
+
+.container {
+    display: flex;
+   flex-wrap: wrap;
+   gap: 20px;
+   justify-content: flex-start;
+    margin-top: 100px; 
+}
+
+.card {
+    width: min-content;
+    padding: 20px;
+    margin: 0 20px;
+    background: #fff;
+    border-radius: 30px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, .04);
+    transition: .4s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card .card-image {
+    position: relative;
+    width: 280px;
+    height: 280px;
+    padding: 0 20px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.card .card-image img {
+    width: 78%;
+    transition: .4s ease;
+}
+
+.card:hover .card-image img {
+    transform: scale(1.02)
+               rotate(-3deg)
+               translateX(-5px);
+}
+
+.card .card-image .bx-star {
+    cursor: pointer;
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 10px;
+    font-size: 20px;
+    color: #9370db;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, .04);
+}
+
+.card .card-content h3 {
+    color: #222;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.card .card-content p {
+    color: #555;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 8px 0 22px;
+    text-align: justify;
+}
+
+.card .card-content button {
+    cursor: pointer;
+    color: #fff;
+    width: 100%;
+    height: 50px;
+    font-size: 22px;
+    font-weight: 600;
+    border-radius: 12px;
+    background: linear-gradient(
+        45deg, #b6a3da , #9370db
+    );
+}
+
+.card .card-image .kiko{
+     width: 110%;
+}
+
+.card .card-image .loreal{
+     width: 25%;
+}
+
+.card .card-image .loreal-item{
+     width: 25%;
+}
+
+
+
+@media (max-width: 1280px) {
+    body {
+        height: unset;
+        padding: 30px 0;
+    }
+
+    .container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .container .card {
+        margin: 20px;
+    }
+}
